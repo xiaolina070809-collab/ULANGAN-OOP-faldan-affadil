@@ -1,0 +1,10 @@
+{
+    "name": "klinik/faldan-paket4",
+    "description": "Aplikasi KlinikFaldan Paket 4 - PHP Native OOP",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
